@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fff3e0;
+    text-align: center;
+}
+
+nav {
+    background: orange;
+    padding: 20px;
+}
+
+nav h2 {
+    display: inline;
+    margin-right: 50px;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+section {
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+button {
+    background: orangered;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
